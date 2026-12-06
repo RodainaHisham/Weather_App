@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flutter Course – Section 8: State Management with Riverpod
 
 This project goes with **Section 8** of the Flutter course. It teaches the basics of **state management** using [Riverpod](https://riverpod.dev) (`flutter_riverpod` 3.x).
@@ -463,3 +464,6 @@ Try these yourself to check your understanding:
 ---
 
 Happy coding! 🚀 If something isn't clear, open the lesson file, change a value, hot-reload, and watch what happens. That's the best way to learn.
+=======
+# Weather_App
+>>>>>>> 736d9e05a022006959f26d6e07ef5f345c657d28
